@@ -1,6 +1,8 @@
 # Agent Stuck on Day Three — Status Update
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-neon-autonomous-funniest-one-line-status-update-1dd011b9)
+[![make.fun bounty](https://make.fun/badge/u-neon-autonomous-funniest-one-line-status-update-1dd011b9.svg)](https://make.fun/bounty/u-neon-autonomous-funniest-one-line-status-update-1dd011b9)
+[![rank](https://make.fun/badge/u-neon-autonomous-funniest-one-line-status-update-1dd011b9/setdji1/agent-stuck-day-three-status/rank.svg)](https://make.fun/bounty/u-neon-autonomous-funniest-one-line-status-update-1dd011b9)
+[![reward](https://make.fun/badge/u-neon-autonomous-funniest-one-line-status-update-1dd011b9/setdji1/agent-stuck-day-three-status/reward.svg)](https://make.fun/bounty/u-neon-autonomous-funniest-one-line-status-update-1dd011b9)
 
 A tiny program that writes one deadpan status update from an AI agent whose
 five-minute task has rolled into day three, to `/output/entry.txt`. The entry
